@@ -6,6 +6,8 @@ profissao = 'Programador'
 
 linguagem = 'Python'
 
+saldo = 45.435
+
 dados = {"nome": "Caio", "idade": 23}
 
 print("Nome: %s Idade: %d" % (nome, idade))
